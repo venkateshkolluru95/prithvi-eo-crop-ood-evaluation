@@ -1,0 +1,89 @@
+{
+  "_comment": "Retrieval recipe for the 4 demo events. bbox=[W,S,E,N] (EPSG:4326); dates are the 3 exact HLS acquisition dates (T1,T2,T3). Feed to code/pipeline/run_event.py or the master notebook.",
+  "events": {
+    "kearney_Nebraska_2": {
+      "reference": "CDL",
+      "region": "auto",
+      "ref_year": 2025,
+      "bbox_WSEN": [
+        -99.652832,
+        40.407108,
+        -98.471128,
+        41.286751
+      ],
+      "dates": [
+        "2025-02-26",
+        "2025-05-31",
+        "2025-08-21"
+      ],
+      "collection_by_date": {
+        "2025057": "HLSL30",
+        "2025151": "HLSS30",
+        "2025233": "HLSL30"
+      }
+    },
+    "rio_grande_brazil_multi_year": {
+      "reference": "MapBiomas",
+      "region": "auto",
+      "ref_year": 2024,
+      "bbox_WSEN": [
+        -54.739511,
+        -29.222823,
+        -53.307316,
+        -27.512513
+      ],
+      "dates": [
+        "2023-12-01",
+        "2024-01-31",
+        "2024-03-11"
+      ],
+      "collection_by_date": {
+        "2023335": "HLSS30",
+        "2024031": "HLSL30",
+        "2024071": "HLSL30"
+      }
+    },
+    "embrun_ottawa_ca_1": {
+      "reference": "AAFC",
+      "region": "auto",
+      "ref_year": 2023,
+      "bbox_WSEN": [
+        -75.665477,
+        45.044824,
+        -74.627915,
+        45.750552
+      ],
+      "dates": [
+        "2023-05-23",
+        "2023-08-23",
+        "2023-11-16"
+      ],
+      "collection_by_date": {
+        "2023143": "HLSS30",
+        "2023235": "HLSS30",
+        "2023320": "HLSS30"
+      }
+    },
+    "thizy_les_bourgs_fr": {
+      "reference": "EUCROPMAP",
+      "region": "auto",
+      "ref_year": 2022,
+      "bbox_WSEN": [
+        3.215929,
+        45.867094,
+        5.512224,
+        46.258901
+      ],
+      "dates": [
+        "2022-04-17",
+        "2022-07-16",
+        "2022-10-18"
+      ],
+      "collection_by_date": {
+        "2022107": "HLSS30",
+        "2022197": "HLSS30",
+        "2022291": "HLSL30"
+      }
+    }
+  }
+}

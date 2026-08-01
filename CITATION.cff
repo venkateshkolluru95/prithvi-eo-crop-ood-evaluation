@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Operational OOD evaluation of Prithvi-EO crop-type models — code & sample data"
+abstract: >-
+  Pipeline and analysis code for an operational out-of-distribution evaluation of the released
+  Prithvi-EO-2.0-600M-TL and Prithvi-EO-1.0-100M crop-type models across CDL, MapBiomas, AAFC, and
+  EUCROPMAP reference products: HLS retrieval, inference, shared-label-space EXCLUDE validation, and
+  the robustness / temporal / calibration experiments.
+type: software
+authors:
+  - given-names: Venkatesh
+    family-names: Kolluru
+    affiliation: "Earth System Science Center, University of Alabama in Huntsville"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TODO
+  # - given-names: ""      # TODO: add co-authors
+  #   family-names: ""
+license: Apache-2.0
+repository-code: "https://github.com/venkateshkolluru95/prithvi-eo-crop-ood-evaluation"
+# version: "1.0.0"                                        # TODO
+# date-released: "2026-01-01"                             # TODO
+# doi: "10.5281/zenodo.XXXXXXX"                           # TODO after Zenodo archive
+keywords:
+  - Prithvi-EO
+  - geospatial foundation model
+  - crop-type mapping
+  - out-of-distribution evaluation
+  - HLS
+  - remote sensing
+# Optionally add a `preferred-citation:` block pointing to the journal article once published.

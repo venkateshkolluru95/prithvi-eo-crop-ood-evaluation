@@ -1,0 +1,14 @@
+class_id,class_name,ref_pixels,pred_pixels,ref_pct,pred_pct,ref_adjudicable
+0,Natural Vegetation,2182095,618260,8.2139,2.3273,True
+1,Forest,3763101,3973982,14.1652,14.959,True
+2,Corn,0,1697573,0.0,6.3901,False
+3,Soybeans,20060444,14125651,75.5123,53.1723,True
+4,Wetlands,29911,499053,0.1126,1.8786,True
+5,Developed/Barren,283520,962353,1.0672,3.6225,True
+6,Open Water,182960,286931,0.6887,1.0801,True
+7,Winter Wheat,0,522706,0.0,1.9676,False
+8,Alfalfa,0,1843918,0.0,6.9409,False
+9,Fallow/Idle,0,4435,0.0,0.0167,False
+10,Cotton,0,31768,0.0,0.1196,True
+11,Sorghum,0,7,0.0,0.0,False
+12,Other,63783,1999177,0.2401,7.5254,True

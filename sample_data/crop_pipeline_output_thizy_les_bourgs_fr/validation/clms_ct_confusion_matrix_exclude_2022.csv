@@ -1,0 +1,12 @@
+,Pred:Natural Vegetation,Pred:Forest,Pred:Corn,Pred:Soybeans,Pred:Wetlands,Pred:Developed/Barren,Pred:Open Water,Pred:Winter Wheat,Pred:Alfalfa,Pred:Fallow/Idle,Pred:Other
+Ref:Natural Vegetation,0,0,0,0,0,0,0,0,0,0,0
+Ref:Forest,0,0,0,0,0,0,0,0,0,0,0
+Ref:Corn,42827,8108,340086,6633,2133,20756,900,11553,23587,8,39192
+Ref:Soybeans,4933,1282,30571,14203,402,2618,140,635,2017,1,5838
+Ref:Wetlands,0,0,0,0,0,0,0,0,0,0,0
+Ref:Developed/Barren,0,0,0,0,0,0,0,0,0,0,0
+Ref:Open Water,0,0,0,0,0,0,0,0,0,0,0
+Ref:Winter Wheat,47373,4883,17405,4274,863,22140,450,120373,32445,56,176771
+Ref:Alfalfa,0,0,0,0,0,0,0,0,0,0,0
+Ref:Fallow/Idle,0,0,0,0,0,0,0,0,0,0,0
+Ref:Other,0,0,0,0,0,0,0,0,0,0,0

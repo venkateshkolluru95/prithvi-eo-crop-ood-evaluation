@@ -1,0 +1,147 @@
+{
+  "overall_accuracy": 0.8,
+  "kappa": 0.7194,
+  "f1_macro": 0.3964,
+  "f1_weighted": 0.8014,
+  "n_valid_pixels": 9825423,
+  "n_total_pixels": 10412160,
+  "n_excluded_ref_unmapped": 0,
+  "present_classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "class_names": [
+    "Natural Vegetation",
+    "Forest",
+    "Corn",
+    "Soybeans",
+    "Wetlands",
+    "Developed/Barren",
+    "Open Water",
+    "Winter Wheat",
+    "Alfalfa",
+    "Fallow/Idle",
+    "Cotton",
+    "Sorghum",
+    "Other"
+  ],
+  "per_class": {
+    "Natural Vegetation": {
+      "class_id": 0,
+      "precision": 0.916,
+      "recall": 0.8068,
+      "f1_score": 0.8579,
+      "support_ref": 3366784,
+      "predicted_count": 2965514
+    },
+    "Forest": {
+      "class_id": 1,
+      "precision": 0.1969,
+      "recall": 0.6067,
+      "f1_score": 0.2973,
+      "support_ref": 73524,
+      "predicted_count": 226514
+    },
+    "Corn": {
+      "class_id": 2,
+      "precision": 0.9054,
+      "recall": 0.9118,
+      "f1_score": 0.9086,
+      "support_ref": 3943666,
+      "predicted_count": 3971568
+    },
+    "Soybeans": {
+      "class_id": 3,
+      "precision": 0.6871,
+      "recall": 0.8913,
+      "f1_score": 0.776,
+      "support_ref": 1136794,
+      "predicted_count": 1474661
+    },
+    "Wetlands": {
+      "class_id": 4,
+      "precision": 0.3155,
+      "recall": 0.3041,
+      "f1_score": 0.3097,
+      "support_ref": 299884,
+      "predicted_count": 289012
+    },
+    "Developed/Barren": {
+      "class_id": 5,
+      "precision": 0.492,
+      "recall": 0.475,
+      "f1_score": 0.4833,
+      "support_ref": 525106,
+      "predicted_count": 506948
+    },
+    "Open Water": {
+      "class_id": 6,
+      "precision": 0.4119,
+      "recall": 0.8981,
+      "f1_score": 0.5648,
+      "support_ref": 78547,
+      "predicted_count": 171260
+    },
+    "Winter Wheat": {
+      "class_id": 7,
+      "precision": 0.4414,
+      "recall": 0.4311,
+      "f1_score": 0.4362,
+      "support_ref": 35044,
+      "predicted_count": 34232
+    },
+    "Alfalfa": {
+      "class_id": 8,
+      "precision": 0.714,
+      "recall": 0.2722,
+      "f1_score": 0.3941,
+      "support_ref": 222219,
+      "predicted_count": 84711
+    },
+    "Fallow/Idle": {
+      "class_id": 9,
+      "precision": 0.0405,
+      "recall": 0.0912,
+      "f1_score": 0.0561,
+      "support_ref": 11434,
+      "predicted_count": 25733
+    },
+    "Cotton": {
+      "class_id": 10,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support_ref": 0,
+      "predicted_count": 41787
+    },
+    "Sorghum": {
+      "class_id": 11,
+      "precision": 0.2296,
+      "recall": 0.0136,
+      "f1_score": 0.0258,
+      "support_ref": 93171,
+      "predicted_count": 5536
+    },
+    "Other": {
+      "class_id": 12,
+      "precision": 0.0519,
+      "recall": 0.037,
+      "f1_score": 0.0432,
+      "support_ref": 39250,
+      "predicted_count": 27947
+    }
+  },
+  "reference_dataset": "USDA CDL",
+  "reference_year": 2025
+}

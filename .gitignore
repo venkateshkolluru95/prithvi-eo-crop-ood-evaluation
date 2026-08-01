@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+env/
+
+# Model weights — download from Hugging Face (see docs/MODEL_WEIGHTS.md); do NOT commit
+*.pth
+*.ckpt
+*.safetensors
+
+# Credentials / secrets — never commit
+.netrc
+*.netrc
+.env
+*credentials*
+*token*
+~/.config/earthengine/
+
+# Large raster outputs beyond the provided sample_data
+crop_pipeline_output_*/model_chunks_multitemporal/
+crop_pipeline_output_*/stitched_predictions/
+# (the sample_data/ folder IS tracked; add new full-scene runs to .gitignore as needed)
+
+# OS
+.DS_Store
+Thumbs.db

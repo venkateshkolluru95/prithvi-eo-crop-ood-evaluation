@@ -1,0 +1,139 @@
+{
+  "overall_accuracy": 0.5622,
+  "kappa": 0.4419,
+  "f1_macro": 0.3189,
+  "f1_weighted": 0.6301,
+  "n_valid_pixels": 7843018,
+  "n_total_pixels": 8132912,
+  "n_excluded_ref_unmapped": 264349,
+  "present_classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12
+  ],
+  "class_names": [
+    "Natural Vegetation",
+    "Forest",
+    "Corn",
+    "Soybeans",
+    "Wetlands",
+    "Developed/Barren",
+    "Open Water",
+    "Winter Wheat",
+    "Alfalfa",
+    "Fallow/Idle",
+    "Cotton",
+    "Other"
+  ],
+  "per_class": {
+    "Natural Vegetation": {
+      "class_id": 0,
+      "precision": 0.7256,
+      "recall": 0.5217,
+      "f1_score": 0.607,
+      "support_ref": 2905884,
+      "predicted_count": 2089410
+    },
+    "Forest": {
+      "class_id": 1,
+      "precision": 0.8895,
+      "recall": 0.6168,
+      "f1_score": 0.7284,
+      "support_ref": 2970378,
+      "predicted_count": 2059513
+    },
+    "Corn": {
+      "class_id": 2,
+      "precision": 0.5362,
+      "recall": 0.6651,
+      "f1_score": 0.5938,
+      "support_ref": 544240,
+      "predicted_count": 675048
+    },
+    "Soybeans": {
+      "class_id": 3,
+      "precision": 0.1205,
+      "recall": 0.3646,
+      "f1_score": 0.1812,
+      "support_ref": 31995,
+      "predicted_count": 96792
+    },
+    "Wetlands": {
+      "class_id": 4,
+      "precision": 0.0024,
+      "recall": 0.4094,
+      "f1_score": 0.0048,
+      "support_ref": 2506,
+      "predicted_count": 426754
+    },
+    "Developed/Barren": {
+      "class_id": 5,
+      "precision": 0.4876,
+      "recall": 0.6898,
+      "f1_score": 0.5713,
+      "support_ref": 633783,
+      "predicted_count": 896474
+    },
+    "Open Water": {
+      "class_id": 6,
+      "precision": 0.7157,
+      "recall": 0.8456,
+      "f1_score": 0.7753,
+      "support_ref": 119811,
+      "predicted_count": 141559
+    },
+    "Winter Wheat": {
+      "class_id": 7,
+      "precision": 0.8271,
+      "recall": 0.2338,
+      "f1_score": 0.3646,
+      "support_ref": 632841,
+      "predicted_count": 178910
+    },
+    "Alfalfa": {
+      "class_id": 8,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support_ref": 0,
+      "predicted_count": 927398
+    },
+    "Fallow/Idle": {
+      "class_id": 9,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support_ref": 1580,
+      "predicted_count": 208
+    },
+    "Cotton": {
+      "class_id": 10,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support_ref": 0,
+      "predicted_count": 1601
+    },
+    "Other": {
+      "class_id": 12,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support_ref": 0,
+      "predicted_count": 349351
+    }
+  },
+  "reference_dataset": "EUCROPMAP",
+  "reference_year": 2022,
+  "approach": "exclude",
+  "approach_description": "Ambiguous crop classes excluded from metrics (255)"
+}

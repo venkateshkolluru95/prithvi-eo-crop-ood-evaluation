@@ -1,0 +1,43 @@
+{
+  "event": "crop_pipeline_output_rio_grande_brazil_small_area",
+  "variant": "silv_as_other",
+  "scoring_rule": "strict 13-column; silviculture->Other sensitivity",
+  "silviculture_code9_mapped_to": "Forest (1)",
+  "method": "shared-label-space EXCLUDE (plan \u00a710.4); predictions never masked; ambiguous 41/21 excluded",
+  "harmonized_other_relabeled_pixels": 0,
+  "reference_source": "MapBiomas Brazil",
+  "reference_collection": "Collection 10.1",
+  "reference_asset_id": "projects/mapbiomas-public/assets/brazil/lulc/v1/collection_10_1_2024_v1",
+  "reference_year": 2024,
+  "adjudicable_classes": [
+    "Natural Vegetation",
+    "Forest",
+    "Soybeans",
+    "Wetlands",
+    "Developed/Barren",
+    "Open Water",
+    "Cotton",
+    "Other"
+  ],
+  "not_validatable_classes": [
+    "Corn",
+    "Winter Wheat",
+    "Alfalfa",
+    "Fallow/Idle",
+    "Sorghum"
+  ],
+  "ambiguous_excluded_codes": {
+    "21": "Mosaic of Uses",
+    "41": "Other Temporary Crops"
+  },
+  "ambiguous_excluded_fraction_of_ref": 0.1028,
+  "overall_accuracy": 0.6882,
+  "kappa": 0.4611,
+  "f1_macro": 0.259,
+  "f1_weighted": 0.7651,
+  "n_valid_pixels": 26565814,
+  "soybean_precision": 0.9815,
+  "soybean_recall": 0.6682,
+  "soybean_f1": 0.7951,
+  "soybean_ref_pixels": 20060444
+}

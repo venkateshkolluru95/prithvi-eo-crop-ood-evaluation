@@ -1,0 +1,56 @@
+{
+  "event": "crop_pipeline_output_rio_grande_brazil_multi_year",
+  "variant": "canonical",
+  "scoring_rule": "harmonized-Other: pred\u2208{Corn,WWheat,Alfalfa,Fallow,Sorghum} credited as Other(12) iff reference==Other(12); else error",
+  "silviculture_code9_mapped_to": "Forest (1)",
+  "method": "shared-label-space EXCLUDE (plan \u00a710.4); predictions never masked; ambiguous + country-specific codes excluded",
+  "crop_catchall_policy": "to_other",
+  "excluded_cropland_codes": {
+    "21": "Mosaic of Ag and Pasture",
+    "41": "Mosaic of Crops"
+  },
+  "excluded_cropland_fraction_of_ref": 0.1028,
+  "harmonized_other_relabeled_pixels": 0,
+  "reference_source": "MapBiomas brazil",
+  "reference_collection": "Collection 10.1",
+  "reference_asset_id": "projects/mapbiomas-public/assets/brazil/lulc/collection10_1/mapbiomas_brazil_collection10_1_coverage_v1",
+  "reference_year": 2024,
+  "unmapped_country_specific_codes": {
+    "75": "???"
+  },
+  "unmapped_fraction_of_ref": 0.0,
+  "adjudicable_classes": [
+    "Natural Vegetation",
+    "Forest",
+    "Soybeans",
+    "Wetlands",
+    "Developed/Barren",
+    "Open Water",
+    "Cotton",
+    "Other"
+  ],
+  "not_validatable_classes": [
+    "Corn",
+    "Winter Wheat",
+    "Alfalfa",
+    "Fallow/Idle",
+    "Sorghum"
+  ],
+  "ambiguous_excluded_codes": {
+    "14": "Farming",
+    "18": "Agriculture",
+    "19": "Temporary Crops",
+    "21": "Mosaic of Ag and Pasture",
+    "41": "Mosaic of Crops"
+  },
+  "ambiguous_excluded_fraction_of_ref": 0.1028,
+  "overall_accuracy": 0.6898,
+  "kappa": 0.4637,
+  "f1_macro": 0.2591,
+  "f1_weighted": 0.7676,
+  "n_valid_pixels": 26565814,
+  "soybean_precision": 0.9815,
+  "soybean_recall": 0.6682,
+  "soybean_f1": 0.7951,
+  "soybean_ref_pixels": 20060444
+}

@@ -1,0 +1,12 @@
+class_id,class_name,precision,recall,f1_score,ref_pixels,predicted_pixels
+0,Natural Vegetation,0.0,0.0,0.0,0,95133
+1,Forest,0.0,0.0,0.0,0,14273
+2,Corn,0.8764,0.686,0.7696,495783,388062
+3,Soybeans,0.5656,0.2267,0.3237,62640,25110
+4,Wetlands,0.0,0.0,0.0,0,3398
+5,Developed/Barren,0.0,0.0,0.0,0,45514
+6,Open Water,0.0,0.0,0.0,0,1490
+7,Winter Wheat,0.9081,0.2819,0.4302,427033,132561
+8,Alfalfa,0.0,0.0,0.0,0,58049
+9,Fallow/Idle,0.0,0.0,0.0,0,65
+12,Other,0.0,0.0,0.0,0,221801

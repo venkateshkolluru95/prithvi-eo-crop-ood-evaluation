@@ -1,0 +1,149 @@
+{
+  "overall_accuracy": 0.3116,
+  "kappa": 0.1481,
+  "f1_macro": 0.1067,
+  "f1_weighted": 0.3948,
+  "n_valid_pixels": 1632260,
+  "n_total_pixels": 8132912,
+  "n_excluded_ref_unmapped": 6475107,
+  "present_classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "class_names": [
+    "Natural Vegetation",
+    "Forest",
+    "Corn",
+    "Soybeans",
+    "Wetlands",
+    "Developed/Barren",
+    "Open Water",
+    "Winter Wheat",
+    "Alfalfa",
+    "Fallow/Idle",
+    "Cotton",
+    "Sorghum",
+    "Other"
+  ],
+  "per_class": {
+    "Natural Vegetation": {
+      "class_id": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support_ref": 0,
+      "predicted_count": 11536
+    },
+    "Forest": {
+      "class_id": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support_ref": 0,
+      "predicted_count": 16483
+    },
+    "Corn": {
+      "class_id": 2,
+      "precision": 0.8469,
+      "recall": 0.4307,
+      "f1_score": 0.571,
+      "support_ref": 495783,
+      "predicted_count": 252142
+    },
+    "Soybeans": {
+      "class_id": 3,
+      "precision": 0.1559,
+      "recall": 0.2015,
+      "f1_score": 0.1758,
+      "support_ref": 62640,
+      "predicted_count": 80952
+    },
+    "Wetlands": {
+      "class_id": 4,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support_ref": 0,
+      "predicted_count": 8830
+    },
+    "Developed/Barren": {
+      "class_id": 5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support_ref": 0,
+      "predicted_count": 168457
+    },
+    "Open Water": {
+      "class_id": 6,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support_ref": 0,
+      "predicted_count": 17864
+    },
+    "Winter Wheat": {
+      "class_id": 7,
+      "precision": 0.5785,
+      "recall": 0.195,
+      "f1_score": 0.2917,
+      "support_ref": 427033,
+      "predicted_count": 143980
+    },
+    "Alfalfa": {
+      "class_id": 8,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support_ref": 0,
+      "predicted_count": 425666
+    },
+    "Fallow/Idle": {
+      "class_id": 9,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support_ref": 0,
+      "predicted_count": 4864
+    },
+    "Cotton": {
+      "class_id": 10,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support_ref": 0,
+      "predicted_count": 6935
+    },
+    "Sorghum": {
+      "class_id": 11,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support_ref": 0,
+      "predicted_count": 177
+    },
+    "Other": {
+      "class_id": 12,
+      "precision": 0.4028,
+      "recall": 0.3079,
+      "f1_score": 0.349,
+      "support_ref": 646804,
+      "predicted_count": 494374
+    }
+  },
+  "reference_dataset": "CLMS Crop Types",
+  "reference_year": 2022,
+  "approach": "merge",
+  "approach_description": "Ambiguous crop classes mapped to Other (class 12)"
+}
